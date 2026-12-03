@@ -1,0 +1,9 @@
+cff-version: 1.0.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: Aasa
+given-names: Olaoluwa Paul
+orcid: https://orcid.org/0000-0002-0542-6612
+title:Financing terms, grants and least-cost design of solar–battery–diesel mini-grids in Nigeria: GAMS model, inputs and results
+version: v1.0.0
+date-released: 2026-12-03
