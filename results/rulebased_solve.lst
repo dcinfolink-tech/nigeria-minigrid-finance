@@ -1,0 +1,42 @@
+
+
+COMPILATION TIME     =        0.000 SECONDS      3 MB  54.7.0 8b4e16d1 LEX-LEG
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/27/26 04:08:48 Page 3
+Mini-grid v2 -- rule-based (HOMER-style) benchmark
+E x e c u t i o n
+
+
+----    677 PARAMETER Best  
+
+         C_PV       C_BAT       C_INV        C_DG        LCOE         NPC
+
+A      66.251     251.860      29.037      28.608       0.493  376414.127
+B     233.494     544.905      56.607      55.214       0.445  826998.728
+C     479.650     994.107     118.184      88.789       0.372 1440555.742
+
++     DGshare         CO2     DGhours     Curtail
+
+A       3.253       6.566     504.800       5.871
+B       5.190      18.160     650.100      13.141
+C       1.841      14.064     321.400      17.683
+
+
+**** REPORT FILE SUMMARY
+
+fb /var/lib/condor/execute/dir_120919/gamsexec/rulebased_best.csv
+fg /var/lib/condor/execute/dir_120919/gamsexec/rulebased_grid.csv
+
+
+EXECUTION TIME       =       17.763 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+
+
+USER: NEOS Server License - Production               G250831+0003Ac-GEN
+      University of Wisconsin-Madison                           DCE4604
+      License for teaching and research at degree granting institutions
+
+
+**** FILE SUMMARY
+
+Restart    /var/lib/condor/execute/dir_120919/gamsexec/restart.g00
+Input      /var/lib/condor/execute/dir_120919/gamsexec/MODEL.gms
+Output     /var/lib/condor/execute/dir_120919/gamsexec/solve.lst

@@ -1,0 +1,856 @@
+{
+"t1": [
+[
+"Community",
+"Location (NASA POWER point)",
+"Climate zone",
+"Households",
+"Annual demand (MWh)",
+"Peak demand (kW)",
+"Annual GHI (kWh/m²)",
+"Mean daily GHI (kWh/m²)",
+"Cloudy-day factor, range",
+"Energy per household (kWh/day)",
+"Peak per household (W)",
+"MTF tier, daily energy"
+],
+[
+"Kebbi (A)",
+"12.45°N, 4.20°E",
+"Sudan savanna, hot semi-arid (north-west)",
+"350",
+"102.1",
+"29",
+"2,120",
+"5.81",
+"0.44–0.82",
+"0.80",
+"83",
+"Tier 2"
+],
+[
+"Rivers (B)",
+"4.85°N, 6.90°E",
+"Tropical rainforest, Niger Delta (south-south)",
+"500",
+"248.6",
+"57",
+"1,531",
+"4.19",
+"0.36–0.63",
+"1.36",
+"113",
+"Tier 3"
+],
+[
+"Ogun (C)",
+"7.00°N, 3.45°E",
+"Derived savanna, forest–savanna transition (south-west)",
+"750",
+"518.4",
+"118",
+"1,689",
+"4.63",
+"0.55–0.80",
+"1.89",
+"158",
+"Tier 3"
+]
+],
+"t2": [
+[
+"Parameter",
+"Value",
+"Unit",
+"Sensitivity range",
+"Source"
+],
+[
+"PV capital cost",
+"1150",
+"$/kWp",
+"958-1533",
+"IRENA (2026) Renewable Power Generation Costs in 2025: Africa utility-scale average 837 $/kW (2025); mini-grid premium for small sites"
+],
+[
+"PV O&M",
+"15",
+"$/kWp/yr",
+"–",
+"IRENA (2026): utility-scale 11.23 (non-OECD) to 21.26 (OECD) $/kW/yr; within the opex sensitivity (I21)"
+],
+[
+"PV derating factor",
+"0.8",
+"-",
+"–",
+"Esan et al. (2019)"
+],
+[
+"Battery (Li-ion) installed cost",
+"300",
+"$/kWh",
+"250-400",
+"ESMAP (2023) Energy Storage for Mini Grids, Table 3.1 (250-350 $/kWh) and Table 3.3"
+],
+[
+"Battery life",
+"13",
+"years",
+"–",
+"ESMAP (2023), Table 3.3 (LFP)"
+],
+[
+"Battery replacement cost",
+"0.7",
+"x initial",
+"–",
+"Authors' assumption (expected price decline)"
+],
+[
+"Battery O&M",
+"5",
+"$/kWh/yr",
+"–",
+"Authors' assumption"
+],
+[
+"Battery charge / discharge efficiency",
+"0.95",
+"each",
+"–",
+"Round trip 90%; ESMAP (2023) Table 3.1: 85-95%"
+],
+[
+"Battery minimum SOC",
+"0.2",
+"fraction",
+"–",
+"80% max depth of discharge (conservative vs 90% in ESMAP 2023)"
+],
+[
+"Battery C-rate",
+"0.5",
+"1/h",
+"–",
+"ESMAP (2023) Table 3.1: C/4-2C"
+],
+[
+"Inverter cost",
+"200",
+"$/kW",
+"–",
+"ESMAP (2023), Table 3.3"
+],
+[
+"Inverter life",
+"10",
+"years",
+"–",
+"Authors' assumption"
+],
+[
+"Diesel generator capital cost",
+"500",
+"$/kW",
+"–",
+"HOMER Pro user manual, generator worked example (40 kW: $20,000, i.e. 500 $/kW)"
+],
+[
+"Diesel generator fixed O&M",
+"20",
+"$/kW/yr",
+"–",
+"Authors' assumption; equals 0.014-0.024 $/kW per run-hour in the hybrids vs 0.02 in the HOMER Pro worked example"
+],
+[
+"Diesel generator lifetime",
+"15000",
+"operating h",
+"–",
+"Authors' assumption, common value in hybrid mini-grid studies"
+],
+[
+"Diesel minimum load",
+"0.4",
+"fraction",
+"–",
+"Authors' assumption, standard practice"
+],
+[
+"Fuel curve slope",
+"0.25",
+"L/kWh",
+"–",
+"HOMER linear fuel curve form; full-load use 0.31 L/kWh vs 0.306 in the HOMER Pro worked example"
+],
+[
+"Fuel curve intercept",
+"0.06",
+"L/h per kW",
+"–",
+"HOMER linear fuel curve form; at 40% load 0.40 L/kWh, against 0.36 in the HOMER Pro worked example"
+],
+[
+"Diesel price",
+"1.2",
+"$/L",
+"0.85-1.50",
+"Daggash (2024): rural diesel N1,500/L ($1.26/L) in early 2024; GlobalPetrolPrices (2026): Abuja N1,690/L on 16 Nov 2026; NBS (2026): national average peaked at N3,277/L in May 2026"
+],
+[
+"Distribution cost",
+"160",
+"$/connection",
+"130-280",
+"SEforALL (2024) CAPEX/OPEX benchmark, Nigeria; ESMAP (2019) Table ES.3"
+],
+[
+"Operating overhead",
+"35",
+"$/connection/yr",
+"20-50",
+"SEforALL (2023) mini-grid tariff report, Table 8 and p. 41: Nigerian O&M 27-54 $/customer/yr, average 41; lower value used because equipment O&M is costed separately"
+],
+[
+"Base discount rate (WACC)",
+"0.12",
+"-",
+"0.05-0.20",
+"ESMAP (2023) Table 3.3 uses 11.5%; IEA (2025): local debt above 15%, near 5% in advanced economies"
+],
+[
+"Planning horizon",
+"20",
+"years",
+"–",
+"Common planning horizon for solar hybrid mini-grids"
+],
+[
+"Capital subsidy (sensitivity only)",
+"0",
+"share of CAPEX",
+"0-0.35",
+"Authors' scenario"
+],
+[
+"Demand multiplier (sensitivity only)",
+"1",
+"-",
+"0.5-1.25",
+"Daggash (2024), Energy for Growth Hub memo: average connection used about 0.24 kWh/day"
+],
+[
+"Cloudy days",
+"0.1",
+"share of days",
+"–",
+"NASA POWER daily 2001-2020, dullest decile per month"
+],
+[
+"Cloudy-day factor",
+"by site and month",
+"-",
+"–",
+"NASA POWER daily, points: Kebbi 12.45N 4.20E; Rivers 4.85N 6.90E; Ogun 7.00N 3.45E"
+],
+[
+"Grid-parity tariff (T1)",
+"0.153",
+"$/kWh",
+"–",
+"NERC Supplementary Orders Sep 2026 (KAEDC, PHED, IBEDC), Table 3: Band A N209.50/kWh at N1,369.48/$"
+],
+[
+"Mini-grid tariff floor (T2)",
+"0.3",
+"$/kWh",
+"–",
+"SEforALL (2023) mini-grid tariff report, Table 3: NERC-reported range 0.30-0.90 (April 2022)"
+],
+[
+"Grant per connection (PBG)",
+"600",
+"$/connection",
+"350-600",
+"DARES Project Implementation Manual (2025), Table 1.7"
+],
+[
+"COM package WACC",
+"0.202",
+"-",
+"–",
+"30% debt at 16% + 70% equity at 22%; NERC equity rule (debt + 6%); IEA (2025) local debt >15%"
+],
+[
+"DFI package WACC",
+"0.115",
+"-",
+"–",
+"70% debt at 10% + 30% equity at 15%; ESMAP (2023) Table 3.3"
+],
+[
+"Households A / B / C",
+"350 / 500 / 750",
+"-",
+"–",
+"Archetypes (Table 1)"
+],
+[
+"Emission factor diesel",
+"2.68",
+"kg CO2/L",
+"–",
+"IPCC (2006) Guidelines Vol. 2, Ch. 1: 74.1 t CO2/TJ (Table 1.4), 43.0 TJ/Gg (Table 1.2); density 0.84 kg/L assumed"
+]
+],
+"t3": [
+[
+"Item",
+"Kebbi (A) hybrid",
+"Kebbi (A) diesel-only",
+"Rivers (B) hybrid",
+"Rivers (B) diesel-only",
+"Ogun (C) hybrid",
+"Ogun (C) diesel-only"
+],
+[
+"PV (kWp)",
+"64.1",
+"–",
+"204.6",
+"–",
+"395.1",
+"–"
+],
+[
+"Battery (kWh)",
+"240",
+"–",
+"508",
+"–",
+"912",
+"–"
+],
+[
+"Inverter (kW)",
+"28.7",
+"–",
+"54.9",
+"–",
+"96.5",
+"–"
+],
+[
+"Diesel generator (kW)",
+"7.1",
+"29.0",
+"19.9",
+"56.6",
+"32.3",
+"118.2"
+],
+[
+"Up-front cost incl. distribution ($ per connection)",
+"603",
+"201",
+"977",
+"217",
+"1,178",
+"239"
+],
+[
+"LCOE ($/kWh)",
+"0.457",
+"0.851",
+"0.413",
+"0.672",
+"0.345",
+"0.648"
+],
+[
+"PV output used, incl. via battery (% of demand)",
+"101.5",
+"–",
+"95.1",
+"–",
+"96.5",
+"–"
+],
+[
+"Diesel share of supply (%)",
+"5.3",
+"100.0",
+"10.3",
+"100.0",
+"8.1",
+"100.0"
+],
+[
+"Generator running hours (h/yr)",
+"836",
+"8,760",
+"1,370",
+"8,760",
+"1,398",
+"8,760"
+],
+[
+"CO₂ (t/yr)",
+"4.6",
+"127.0",
+"21.6",
+"265.5",
+"35.5",
+"561.9"
+],
+[
+"PV curtailed (%)",
+"4.7",
+"–",
+"5.7",
+"–",
+"6.2",
+"–"
+]
+],
+"t4": [
+[
+"Community",
+"Package",
+"WACC (%)",
+"PV (kWp)",
+"Battery (kWh)",
+"Generator (kW)",
+"Up-front cost ($/conn)",
+"LCOE ($/kWh)",
+"LCOE net of grant ($/kWh)",
+"Diesel share (%)",
+"CO₂ (t/yr)"
+],
+[
+"Kebbi (A)",
+"COM",
+"20.2",
+"49.3",
+"168",
+"8.2",
+"490",
+"0.596",
+"0.596",
+"25.8",
+"22.1"
+],
+[
+"Kebbi (A)",
+"PBG",
+"20.2",
+"49.3",
+"168",
+"8.2",
+"490",
+"0.596",
+"0.248",
+"25.8",
+"22.1"
+],
+[
+"Kebbi (A)",
+"DFI",
+"11.5",
+"64.1",
+"240",
+"7.1",
+"603",
+"0.449",
+"0.449",
+"5.3",
+"4.6"
+],
+[
+"Kebbi (A)",
+"BLEND",
+"11.5",
+"64.1",
+"240",
+"7.1",
+"603",
+"0.449",
+"0.182",
+"5.3",
+"4.6"
+],
+[
+"Rivers (B)",
+"COM",
+"20.2",
+"106.6",
+"138",
+"33.1",
+"537",
+"0.519",
+"0.519",
+"52.0",
+"108.2"
+],
+[
+"Rivers (B)",
+"PBG",
+"20.2",
+"104.7",
+"134",
+"33.6",
+"531",
+"0.519",
+"0.298",
+"52.7",
+"109.6"
+],
+[
+"Rivers (B)",
+"DFI",
+"11.5",
+"204.6",
+"508",
+"19.9",
+"977",
+"0.405",
+"0.405",
+"10.3",
+"21.6"
+],
+[
+"Rivers (B)",
+"BLEND",
+"11.5",
+"204.6",
+"508",
+"19.9",
+"977",
+"0.405",
+"0.249",
+"10.3",
+"21.6"
+],
+[
+"Ogun (C)",
+"COM",
+"20.2",
+"256.1",
+"403",
+"42.2",
+"766",
+"0.449",
+"0.449",
+"37.6",
+"162.8"
+],
+[
+"Ogun (C)",
+"PBG",
+"20.2",
+"256.6",
+"404",
+"42.2",
+"767",
+"0.449",
+"0.269",
+"37.6",
+"162.4"
+],
+[
+"Ogun (C)",
+"DFI",
+"11.5",
+"395.2",
+"912",
+"32.3",
+"1,178",
+"0.338",
+"0.338",
+"8.1",
+"35.5"
+],
+[
+"Ogun (C)",
+"BLEND",
+"11.5",
+"395.2",
+"912",
+"32.3",
+"1,178",
+"0.338",
+"0.226",
+"8.1",
+"35.5"
+]
+],
+"t5": [
+[
+"Community",
+"Package",
+"Up-front cost ($/conn)",
+"Grant needed for $0.153/kWh ($/conn)",
+"Grant needed for $0.30/kWh ($/conn)",
+"Net LCOE with $350 grant ($/kWh)",
+"Net LCOE with $600 grant ($/kWh)"
+],
+[
+"Kebbi (A)",
+"COM",
+"490",
+"624ᵃ",
+"417",
+"0.348",
+"0.248"
+],
+[
+"Kebbi (A)",
+"DFI",
+"603",
+"666ᵃ",
+"335",
+"0.293",
+"0.182"
+],
+[
+"Rivers (B)",
+"COM",
+"537",
+"878ᵃ",
+"525",
+"0.373",
+"0.298"
+],
+[
+"Rivers (B)",
+"DFI",
+"977",
+"968",
+"404",
+"0.314",
+"0.249"
+],
+[
+"Ogun (C)",
+"COM",
+"766",
+"987ᵃ",
+"496",
+"0.344",
+"0.269"
+],
+[
+"Ogun (C)",
+"DFI",
+"1,178",
+"988",
+"205",
+"0.273",
+"0.226"
+]
+],
+"t6": [
+[
+"Item",
+"Kebbi (A) MILP",
+"Kebbi (A) rule-based",
+"Rivers (B) MILP",
+"Rivers (B) rule-based",
+"Ogun (C) MILP",
+"Ogun (C) rule-based"
+],
+[
+"PV (kWp)",
+"64.1",
+"66.3",
+"204.6",
+"233.5",
+"395.1",
+"479.6"
+],
+[
+"Battery (kWh)",
+"240",
+"252",
+"508",
+"545",
+"912",
+"994"
+],
+[
+"Inverter (kW)",
+"28.7",
+"29.0",
+"54.9",
+"56.6",
+"96.5",
+"118.2"
+],
+[
+"Diesel generator (kW)",
+"7.1",
+"28.6",
+"19.9",
+"55.2",
+"32.3",
+"88.8"
+],
+[
+"LCOE ($/kWh)",
+"0.457",
+"0.493",
+"0.413",
+"0.445",
+"0.345",
+"0.372"
+],
+[
+"Diesel share (%)",
+"5.3",
+"3.3",
+"10.3",
+"5.2",
+"8.1",
+"1.8"
+],
+[
+"Generator running hours (h/yr)",
+"836",
+"505",
+"1,370",
+"650",
+"1,398",
+"321"
+],
+[
+"CO₂ (t/yr)",
+"4.6",
+"6.6",
+"21.6",
+"18.2",
+"35.5",
+"14.1"
+],
+[
+"PV curtailed (%)",
+"4.7",
+"5.9",
+"5.7",
+"13.1",
+"6.2",
+"17.7"
+],
+[
+"Cost saving of co-optimisation (%)",
+"7.4",
+"",
+"7.2",
+"",
+"7.2",
+""
+]
+],
+"t7": [
+[
+"Parameter",
+"Range tested",
+"Kebbi (A) LCOE low / high ($/kWh)",
+"Rivers (B) LCOE low / high ($/kWh)",
+"Ogun (C) LCOE low / high ($/kWh)",
+"Rank A",
+"Rank B",
+"Rank C"
+],
+[
+"Discount rate",
+"5–20%",
+"0.351 / 0.593",
+"0.309 / 0.517",
+"0.254 / 0.447",
+"1",
+"1",
+"1"
+],
+[
+"Demand",
+"0.5–1.25 ×",
+"0.650 / 0.418",
+"0.527 / 0.391",
+"0.427 / 0.329",
+"2",
+"2",
+"2"
+],
+[
+"Operating overhead",
+"20–50 $/conn/yr",
+"0.406 / 0.508",
+"0.383 / 0.443",
+"0.323 / 0.367",
+"3",
+"5",
+"5"
+],
+[
+"Capital subsidy",
+"0–35% of CAPEX",
+"0.457 / 0.359",
+"0.413 / 0.317",
+"0.345 / 0.262",
+"4",
+"3",
+"3"
+],
+[
+"Distribution cost",
+"130–280 $/conn",
+"0.443 / 0.512",
+"0.405 / 0.446",
+"0.339 / 0.368",
+"5",
+"7",
+"8"
+],
+[
+"Battery cost",
+"250–400 $/kWh",
+"0.439 / 0.494",
+"0.397 / 0.442",
+"0.332 / 0.372",
+"6",
+"6",
+"6"
+],
+[
+"PV cost",
+"958–1,533 $/kWp",
+"0.441 / 0.489",
+"0.391 / 0.453",
+"0.325 / 0.383",
+"7",
+"4",
+"4"
+],
+[
+"Irradiance",
+"0.85–1.10 ×",
+"0.476 / 0.447",
+"0.437 / 0.400",
+"0.368 / 0.333",
+"8",
+"9",
+"7"
+],
+[
+"Diesel price",
+"0.85–1.50 $/L",
+"0.449 / 0.461",
+"0.384 / 0.421",
+"0.329 / 0.352",
+"9",
+"8",
+"9"
+]
+]
+}

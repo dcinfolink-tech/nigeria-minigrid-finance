@@ -1,0 +1,5 @@
+pandas
+openpyxl
+matplotlib
+highspy
+python-docx

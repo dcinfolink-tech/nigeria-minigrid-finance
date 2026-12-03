@@ -1,0 +1,1515 @@
+
+
+COMPILATION TIME     =        0.000 SECONDS      3 MB  54.7.0 8b4e16d1 LEX-LEG
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 3
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 605
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 4
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 605
+
+
+LOOPS                                    c   B
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.017 SECONDS      6 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 5
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 605
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  605
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           102727.9810
+
+ RESOURCE USAGE, LIMIT        901.364       900.000
+ ITERATION COUNT, LIMIT   6828564    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.36sec (det. 1321754.52 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       102727.980985    (6.82856e+06 iterations, 2.10293e+06 nodes
+                                                                              )
+
+Best possible:      102484.240697
+Absolute gap:          243.740288
+Relative gap:            0.002373
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 6
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 7
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   fuel
+                                       lvl   low
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.016 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p fuel
+                                        lvl low
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 8
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            95472.7301
+
+ RESOURCE USAGE, LIMIT        900.019       900.000
+ ITERATION COUNT, LIMIT  11744350    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 900.02sec (det. 1104535.61 ticks)
+
+
+Resource limit exceeded
+MIP Solution:        95472.730144    (1.17444e+07 iterations, 902025 nodes)
+
+Best possible:       94796.048075
+Absolute gap:          676.682069
+Relative gap:            0.007088
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 9
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 10
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   fuel
+                                       lvl   high
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  1 projected
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.022 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p fuel
+                                        lvl high
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 11
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           104698.5615
+
+ RESOURCE USAGE, LIMIT        901.187       900.000
+ ITERATION COUNT, LIMIT   5926170    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.18sec (det. 1048118.87 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       104698.561547    (5.92617e+06 iterations, 1.80818e+06 nodes
+                                                                              )
+
+Best possible:      104570.833580
+Absolute gap:          127.727967
+Relative gap:            0.001220
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 12
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 13
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   battery
+                                       lvl   low
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.023 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p battery
+                                        lvl low
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 14
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            98780.4279
+
+ RESOURCE USAGE, LIMIT        901.170       900.000
+ ITERATION COUNT, LIMIT   5566801    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.17sec (det. 1071808.59 ticks)
+
+
+Resource limit exceeded
+MIP Solution:        98780.427903    (5.5668e+06 iterations, 1.55238e+06 nodes)
+
+Best possible:       98607.618102
+Absolute gap:          172.809801
+Relative gap:            0.001749
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 15
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 16
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   battery
+                                       lvl   high
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.039 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p battery
+                                        lvl high
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 17
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           109842.2467
+
+ RESOURCE USAGE, LIMIT        901.182       900.000
+ ITERATION COUNT, LIMIT   8003741    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.18sec (det. 1027360.59 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       109842.246701    (8.00374e+06 iterations, 1.38956e+06 nodes
+                                                                              )
+
+Best possible:      109534.585774
+Absolute gap:          307.660927
+Relative gap:            0.002801
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 18
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 19
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   pv
+                                       lvl   low
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  3 projected
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.039 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p pv
+                                        lvl low
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 20
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            97224.6728
+
+ RESOURCE USAGE, LIMIT        901.305       900.000
+ ITERATION COUNT, LIMIT   4761496    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.30sec (det. 920245.26 ticks)
+
+
+Resource limit exceeded
+MIP Solution:        97224.672788    (4.7615e+06 iterations, 1.50551e+06 nodes)
+
+Best possible:       96988.642100
+Absolute gap:          236.030689
+Relative gap:            0.002428
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 21
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 22
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   pv
+                                       lvl   high
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.065 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p pv
+                                        lvl high
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 23
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           112608.9021
+
+ RESOURCE USAGE, LIMIT        901.968       900.000
+ ITERATION COUNT, LIMIT   4717639    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.96sec (det. 916953.65 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       112608.902059    (4.71764e+06 iterations, 1.44424e+06 nodes
+                                                                              )
+
+Best possible:      112351.842314
+Absolute gap:          257.059745
+Relative gap:            0.002283
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 24
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 4.374E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 25
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   irrad
+                                       lvl   low
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  1 projected
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.038 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p irrad
+                                        lvl low
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 26
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           108635.6783
+
+ RESOURCE USAGE, LIMIT        901.346       900.000
+ ITERATION COUNT, LIMIT   4500308    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.34sec (det. 939900.69 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       108635.678293    (4.50031e+06 iterations, 1.44018e+06 nodes
+                                                                              )
+
+Best possible:      108501.066487
+Absolute gap:          134.611805
+Relative gap:            0.001239
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 27
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.661E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 28
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   irrad
+                                       lvl   high
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.063 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p irrad
+                                        lvl high
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 29
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            99553.3023
+
+ RESOURCE USAGE, LIMIT        901.072       900.000
+ ITERATION COUNT, LIMIT   5239952    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.07sec (det. 962912.37 ticks)
+
+
+Resource limit exceeded
+MIP Solution:        99553.302313    (5.23995e+06 iterations, 1.52522e+06 nodes
+                                                                              )
+
+Best possible:       99327.675538
+Absolute gap:          225.626775
+Relative gap:            0.002266
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 30
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.392E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 31
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   discount
+                                       lvl   low
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.041 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p discount
+                                        lvl low
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 32
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            76710.6609
+
+ RESOURCE USAGE, LIMIT        900.978       900.000
+ ITERATION COUNT, LIMIT   5688086    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 900.97sec (det. 935104.38 ticks)
+
+
+Resource limit exceeded
+MIP Solution:        76710.660852    (5.68809e+06 iterations, 1.57211e+06 nodes
+                                                                              )
+
+Best possible:       76547.205604
+Absolute gap:          163.455249
+Relative gap:            0.002131
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 33
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 3.393E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 34
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   discount
+                                       lvl   high
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.042 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p discount
+                                        lvl high
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 35
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           128519.9695
+
+ RESOURCE USAGE, LIMIT        900.019       900.000
+ ITERATION COUNT, LIMIT   8110646    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 900.02sec (det. 915195.49 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       128519.969541    (8.11065e+06 iterations, 768302 nodes)
+
+Best possible:      127421.252805
+Absolute gap:         1098.716736
+Relative gap:            0.008549
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 36
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 37
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   subsidy
+                                       lvl   low
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  2 projected
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.059 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p subsidy
+                                        lvl low
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 38
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           102731.5415
+
+ RESOURCE USAGE, LIMIT        901.573       900.000
+ ITERATION COUNT, LIMIT   5446866    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.57sec (det. 1054858.12 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       102731.541523    (5.44687e+06 iterations, 1.69484e+06 nodes
+                                                                              )
+
+Best possible:      102484.112045
+Absolute gap:          247.429478
+Relative gap:            0.002409
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 39
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.446E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 40
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   subsidy
+                                       lvl   high
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.039 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p subsidy
+                                        lvl high
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 41
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            78899.9530
+
+ RESOURCE USAGE, LIMIT        901.474       900.000
+ ITERATION COUNT, LIMIT   6204010    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.47sec (det. 1066742.27 ticks)
+
+
+Resource limit exceeded
+MIP Solution:        78899.953040    (6.20401e+06 iterations, 1.94477e+06 nodes
+                                                                              )
+
+Best possible:       78721.894836
+Absolute gap:          178.058204
+Relative gap:            0.002257
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 42
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 3.653E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 43
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   demand
+                                       lvl   low
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  1 projected
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.037 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p demand
+                                        lvl low
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 44
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            65470.0258
+
+ RESOURCE USAGE, LIMIT        901.404       900.000
+ ITERATION COUNT, LIMIT   5537771    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.40sec (det. 1055093.80 ticks)
+
+
+Resource limit exceeded
+MIP Solution:        65470.025825    (5.53777e+06 iterations, 1.56951e+06 nodes
+                                                                              )
+
+Best possible:       65375.090361
+Absolute gap:           94.935464
+Relative gap:            0.001450
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 45
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 9.133E+00, 2.821E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 46
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   demand
+                                       lvl   high
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  1 projected
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.034 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p demand
+                                        lvl high
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 47
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           121362.0770
+
+ RESOURCE USAGE, LIMIT        901.683       900.000
+ ITERATION COUNT, LIMIT   5321994    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.68sec (det. 1030414.97 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       121362.077038    (5.32199e+06 iterations, 1.66477e+06 nodes
+                                                                              )
+
+Best possible:      121052.458112
+Absolute gap:          309.618926
+Relative gap:            0.002551
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 48
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.071E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 49
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   opex
+                                       lvl   low
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  1 projected
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.043 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p opex
+                                        lvl low
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 50
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            95229.2590
+
+ RESOURCE USAGE, LIMIT        901.293       900.000
+ ITERATION COUNT, LIMIT   5519989    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.29sec (det. 1074539.00 ticks)
+
+
+Resource limit exceeded
+MIP Solution:        95229.258975    (5.51999e+06 iterations, 1.66562e+06 nodes
+                                                                              )
+
+Best possible:       95069.695237
+Absolute gap:          159.563738
+Relative gap:            0.001676
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 51
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 3.571E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 52
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   opex
+                                       lvl   high
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.030 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p opex
+                                        lvl high
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 53
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           110231.6187
+
+ RESOURCE USAGE, LIMIT        901.499       900.000
+ ITERATION COUNT, LIMIT   5341804    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.49sec (det. 1012610.87 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       110231.618716    (5.3418e+06 iterations, 1.5524e+06 nodes)
+
+Best possible:      110051.447417
+Absolute gap:          180.171300
+Relative gap:            0.001634
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 54
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.620E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 55
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   dist
+                                       lvl   low
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  2 projected
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.035 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p dist
+                                        lvl low
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 56
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           100723.1517
+
+ RESOURCE USAGE, LIMIT        901.565       900.000
+ ITERATION COUNT, LIMIT   4736378    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.56sec (det. 943050.15 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       100723.151728    (4.73638e+06 iterations, 1.52129e+06 nodes
+                                                                              )
+
+Best possible:      100475.434312
+Absolute gap:          247.717416
+Relative gap:            0.002459
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 57
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Range Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 3.624E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 58
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Model Statistics    SOLVE MiniGrid Using MIP From line 703
+
+
+LOOPS                                    c   B
+                                         p   dist
+                                       lvl   high
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.036 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          p dist
+                                        lvl high
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 59
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+Solution Report     SOLVE MiniGrid Using MIP From line 703
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  703
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           110762.2213
+
+ RESOURCE USAGE, LIMIT        901.337       900.000
+ ITERATION COUNT, LIMIT   4842112    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 901.33sec (det. 953778.48 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       110762.221290    (4.84211e+06 iterations, 1.46118e+06 nodes
+                                                                              )
+
+Best possible:      110582.938198
+Absolute gap:          179.283091
+Relative gap:            0.001619
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 11/28/26 04:25:40 Page 60
+Mini-grid MILP v2 -- one-at-a-time sensitivity (57 runs)
+E x e c u t i o n
+
+
+----    777 PARAMETER Base  
+
+         WACC         CRF        C_PV       C_BAT       C_INV        C_DG
+
+B       0.120       0.134     204.568     508.199      54.796      19.856
+
++        LCOE         NPC      CAPEX0     PVshare    BATshare     DGshare
+
+B       0.413  767320.863  488599.772      95.056      49.709      10.314
+
++         CO2     DGhours     Curtail
+
+B      21.554    1369.800       5.655
+
+
+----    777 PARAMETER StatB  
+
+B 8.000
+
+
+----    777 PARAMETER StatS  
+
+                   low        high
+
+B.fuel           8.000       8.000
+B.battery        8.000       8.000
+B.pv             8.000       8.000
+B.irrad          8.000       8.000
+B.discount       8.000       8.000
+B.subsidy        8.000       8.000
+B.demand         8.000       8.000
+B.opex           8.000       8.000
+B.dist           8.000       8.000
+
+
+**** REPORT FILE SUMMARY
+
+fo /var/lib/condor/execute/dir_1622708/gamsexec/sensitivity_results_B.csv
+
+
+EXECUTION TIME       =    17149.696 SECONDS      8 MB  54.7.0 8b4e16d1 LEX-LEG
+
+
+USER: NEOS Server License - Production               G250831+0003Ac-GEN
+      University of Wisconsin-Madison                           DCE4604
+      License for teaching and research at degree granting institutions
+
+
+**** FILE SUMMARY
+
+Restart    /var/lib/condor/execute/dir_1622708/gamsexec/restart.g00
+Input      /var/lib/condor/execute/dir_1622708/gamsexec/MODEL.gms
+Output     /var/lib/condor/execute/dir_1622708/gamsexec/solve.lst

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Financing terms, grants and least-cost design of solar–battery–diesel mini-grids in Nigeria: GAMS model, inputs and results"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Aasa
+    given-names: Olaoluwa Paul
+    affiliation: "School of Architecture, Construction Economics and Management, Ardhi University, Dar es Salaam, Tanzania"
+keywords: [mini-grid, MILP, GAMS, Nigeria, cost of capital, results-based grant, solar PV]

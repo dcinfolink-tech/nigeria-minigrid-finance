@@ -1,0 +1,575 @@
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 1
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+C o m p i l a t i o n
+
+
+
+
+COMPILATION TIME     =        0.005 SECONDS      3 MB  54.7.0 8b4e16d1 LEX-LEG
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 2
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Range Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 3.285E+00, 2.385E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 7.997E-05, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 3
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Model Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+LOOPS                                    c   A
+                                         f   COM
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,112     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.045 SECONDS      7 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c A
+                                          f COM
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 4
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Solution Report     SOLVE MiniGrid Using MIP From line 626
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  626
+
+**** SOLVER STATUS     1 Normal Completion
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            57273.4774
+
+ RESOURCE USAGE, LIMIT         85.137       900.000
+ ITERATION COUNT, LIMIT     45599    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (102): integer optimal, tolerance.
+--- Cplex Time: 85.13sec (det. 17102.50 ticks)
+
+
+Solution satisfies tolerances
+MIP Solution:        57273.477399    (45599 iterations, 7170 nodes)
+
+Best possible:       57216.232192
+Absolute gap:           57.245207
+Relative gap:            0.001000
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 5
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Range Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 3.285E+00, 1.951E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 7.997E-05, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 6
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Model Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+LOOPS                                    c   A
+                                         f   DFI
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,112     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.065 SECONDS      8 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c A
+                                          f DFI
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 7
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Solution Report     SOLVE MiniGrid Using MIP From line 626
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  626
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            43200.9359
+
+ RESOURCE USAGE, LIMIT        900.131       900.000
+ ITERATION COUNT, LIMIT    871067    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 900.12sec (det. 192856.17 ticks)
+
+
+Resource limit exceeded
+MIP Solution:        43200.935913    (871067 iterations, 250345 nodes)
+
+Best possible:       43141.094029
+Absolute gap:           59.841884
+Relative gap:            0.001385
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 8
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Range Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 3.408E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 9
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Model Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+LOOPS                                    c   B
+                                         f   COM
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  1 projected
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.073 SECONDS      8 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          f COM
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 10
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Solution Report     SOLVE MiniGrid Using MIP From line 626
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  626
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           121009.7765
+
+ RESOURCE USAGE, LIMIT        900.083       900.000
+ ITERATION COUNT, LIMIT   1730995    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 900.08sec (det. 305929.05 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       121009.776453    (1.731e+06 iterations, 334418 nodes)
+
+Best possible:      120432.834994
+Absolute gap:          576.941458
+Relative gap:            0.004768
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 11
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Range Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 7.306E+00, 2.788E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 5.146E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 12
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Model Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+LOOPS                                    c   B
+                                         f   DFI
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  2 projected
+NON ZERO ELEMENTS        29,114     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.074 SECONDS      8 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c B
+                                          f DFI
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 13
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Solution Report     SOLVE MiniGrid Using MIP From line 626
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  626
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE            91774.7491
+
+ RESOURCE USAGE, LIMIT        900.031       900.000
+ ITERATION COUNT, LIMIT   1619376    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 900.03sec (det. 342182.61 ticks)
+
+
+Resource limit exceeded
+MIP Solution:        91774.749076    (1.61938e+06 iterations, 545778 nodes)
+
+Best possible:       91601.364602
+Absolute gap:          173.384473
+Relative gap:            0.001889
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 14
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Range Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 1.428E+01, 5.112E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 9.878E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 15
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Model Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+LOOPS                                    c   C
+                                         f   COM
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918
+NON ZERO ELEMENTS        29,112     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.095 SECONDS      8 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c C
+                                          f COM
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 16
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Solution Report     SOLVE MiniGrid Using MIP From line 626
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  626
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           214282.3475
+
+ RESOURCE USAGE, LIMIT        900.079       900.000
+ ITERATION COUNT, LIMIT   1994830    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 900.07sec (det. 309277.00 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       214282.347464    (1.99483e+06 iterations, 353326 nodes)
+
+Best possible:      213745.502281
+Absolute gap:          536.845183
+Relative gap:            0.002505
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 17
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Range Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+RANGE STATISTICS (ABSOLUTE NON-ZERO FINITE VALUES)
+
+RHS       [min, max] : [ 1.428E+01, 4.181E+04] - Zero values observed as well
+Bound     [min, max] : [ 1.000E+00, 1.000E+04] - Zero values observed as well
+Matrix    [min, max] : [ 9.878E-04, 5.000E+03]
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 18
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Model Statistics    SOLVE MiniGrid Using MIP From line 626
+
+
+LOOPS                                    c   C
+                                         f   DFI
+
+
+MODEL STATISTICS
+
+BLOCKS OF EQUATIONS          20     SINGLE EQUATIONS        9,794
+BLOCKS OF VARIABLES          18     SINGLE VARIABLES        6,918  13 projected
+NON ZERO ELEMENTS        29,112     DISCRETE VARIABLES      1,152
+
+
+GENERATION TIME      =        0.071 SECONDS      8 MB  54.7.0 8b4e16d1 LEX-LEG
+               L O O P S                  c C
+                                          f DFI
+
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 19
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+Solution Report     SOLVE MiniGrid Using MIP From line 626
+
+
+               S O L V E      S U M M A R Y
+
+     MODEL   MiniGrid            OBJECTIVE  TotalCost
+     TYPE    MIP                 DIRECTION  MINIMIZE
+     SOLVER  CPLEX               FROM LINE  626
+
+**** SOLVER STATUS     3 Resource Interrupt
+**** MODEL STATUS      8 Integer Solution
+**** OBJECTIVE VALUE           158255.4833
+
+ RESOURCE USAGE, LIMIT        900.104       900.000
+ ITERATION COUNT, LIMIT   1220724    2147483647
+--- GAMS/CPLEX licensed for continuous and discrete problems.
+--- GMO setup time: 0.00s
+--- Space for names approximately 0.46 Mb
+--- Use option 'names no' to turn use of names off
+--- GMO memory 3.38 Mb (peak 3.43 Mb)
+--- Dictionary memory 0.00 Mb
+--- Cplex 22.2.0.1 link memory 0.24 Mb (peak 1.18 Mb)
+--- Starting Cplex
+
+
+--- MIP status (107): time limit exceeded.
+--- Cplex Time: 900.10sec (det. 258190.56 ticks)
+
+
+Resource limit exceeded
+MIP Solution:       158255.483265    (1.22072e+06 iterations, 379222 nodes)
+
+Best possible:      158030.872113
+Absolute gap:          224.611152
+Relative gap:            0.001419
+
+
+
+**** REPORT SUMMARY :        0     NONOPT
+                             0 INFEASIBLE
+                             0  UNBOUNDED
+GAMS 54.7.0  8b4e16d1 Nov 9, 2026           LEX-LEG x86 64bit/Linux - 12/01/26 12:50:33 Page 20
+Mini-grid MILP v3 -- PV cost check at 837 $/kWp
+E x e c u t i o n
+
+
+----    708 PARAMETER R  
+
+             WACC         CRF        C_PV       C_BAT       C_INV        C_DG
+
+A.COM     0.20200     0.20723    60.19813   221.01114    22.91494     7.41676
+A.DFI     0.11500     0.12970    65.55220   245.38919    28.96507     7.02425
+B.COM     0.20200     0.20723   136.74572   233.62597    39.69295    22.85247
+B.DFI     0.11500     0.12970   228.57946   507.67280    55.00664    18.75965
+C.COM     0.20200     0.20723   315.56318   581.48765    89.65057    37.73093
+C.DFI     0.11500     0.12970   442.42919   908.60615   115.01197    28.23648
+
+    +        LCOE         NPC      CAPEX0     PVshare    BATshare     DGshare
+
+A.COM     0.56072 2.763787E+5 1.809805E+5    95.61540    57.68272    10.61626
+A.DFI     0.42295 3.330713E+5 1.937891E+5   102.84107    63.80802     4.05232
+B.COM     0.48674 5.839443E+5 2.839088E+5    63.18739    27.28912    39.76074
+B.DFI     0.36915 7.075664E+5 4.440040E+5    98.90287    52.36561     6.75436
+C.COM     0.41339 1.034040E+6 5.953683E+5    77.44545    28.95998    25.68319
+C.DFI     0.30530 1.220121E+6 8.000157E+5   100.18584    45.70938     4.75230
+
+    +         CO2     DGhours     Curtail         Gap
+
+A.COM     9.19581  1618.70000     4.33698     0.00100
+A.DFI     3.54728   685.30000     5.51159     0.00139
+B.COM    82.60157  4455.30000     6.18022     0.00477
+B.DFI    14.20490   979.30000    12.14845     0.00189
+C.COM   111.11785  3613.00000     5.82762     0.00251
+C.DFI    20.77174   939.80000    13.10865     0.00142
+
+
+----    708 PARAMETER NetLCOE  
+
+          COM         DFI
+
+A     0.56072     0.42295
+B     0.48674     0.36915
+C     0.41339     0.30530
+
+
+----    708 PARAMETER NetLCOE350  
+
+          COM         DFI
+
+A     0.56072     0.42295
+B     0.48674     0.36915
+C     0.41339     0.30530
+
+
+----    708 PARAMETER GrantNeeded  grant per connection to reach tariff tt ($)
+
+         Grant_T1    Grant_T2
+
+A.COM      574.19      367.17
+A.DFI      607.38      276.63
+B.COM      800.78      448.06
+B.DFI      828.60      265.08
+C.COM      868.44      378.17
+C.DFI      811.56       28.26
+
+
+----    708 PARAMETER Tariff  
+
+Grant_T1 0.153,    Grant_T2 0.300
+
+
+----    708 PARAMETER SolveStat  
+
+          COM         DFI
+
+A       1.000       3.000
+B       3.000       3.000
+C       3.000       3.000
+
+
+----    708 PARAMETER ModelStat  
+
+          COM         DFI
+
+A       8.000       8.000
+B       8.000       8.000
+C       8.000       8.000
+
+
+----    708 PARAMETER CkW  
+
+          COM         DFI
+
+A 2.76223E-13 1.24113E-13
+B 4.38053E-13 7.58504E-13
+C 5.08535E-11 9.99989E-10
+
+
+----    708 PARAMETER CkC  
+
+          COM         DFI
+
+A 1.27039E-15 4.37895E-15
+B 3.60762E-15 1.74417E-15
+C 3.80296E-15 5.33322E-15
+
+
+**** REPORT FILE SUMMARY
+
+fo /var/lib/condor/execute/dir_2563495/gamsexec/pv837_results.csv
+
+
+EXECUTION TIME       =     4589.459 SECONDS      8 MB  54.7.0 8b4e16d1 LEX-LEG
+
+
+USER: NEOS Server License - Production               G250831+0003Ac-GEN
+      University of Wisconsin-Madison                           DCE4604
+      License for teaching and research at degree granting institutions
+
+
+**** FILE SUMMARY
+
+Input      /var/lib/condor/execute/dir_2563495/gamsexec/MODEL.gms
+Output     /var/lib/condor/execute/dir_2563495/gamsexec/solve.lst
